@@ -16,6 +16,8 @@ from api import create_api  # ajuste se create_api for de outro módulo
 from packaging.version import parse
 from pathlib import Path
 import gradio
+from modules.shared_cmd_options import cmd_opts  # populated by argument parsing in upstream webui
+
 
 def limpar_temp_dir():
     if shared.opts.clean_temp_dir_at_start:
